@@ -1,0 +1,58 @@
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+}
+
+#h4{
+    margin-top: 10px;
+}
+
+#card-1{
+    border: 1px solid black;
+    height: 10vh;
+    width: 50px;
+    display: flex;
+    flex-direction: column;
+
+}
+#card-input{
+
+    display: flex;
+    flex-direction: column;
+
+}
+#input-1{
+    width: 20%;
+    margin-top: 10px;
+}
+
+#input-text{
+    width: 30%;
+}
+#bg-col{
+    background-color: #173557;
+    color: white;
+}
+#card{
+    height: 80px;
+    min-height: 35vh;
+}
+#card-5{
+    height: 30px;
+    min-height: 35vh;
+}
+#clear-output{
+    margin-top: 10px;
+}
